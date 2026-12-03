@@ -1,0 +1,555 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww29200\viewh18460\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \{\
+  "ConceptSets": [\
+    \{\
+      "id": 3,\
+      "name": "Herpes Zoster (Diagnosis)",\
+      "expression": \{\
+        "items": [\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "ICD10 code",\
+              "CONCEPT_CODE": "B02.0",\
+              "CONCEPT_ID": 45542547,\
+              "CONCEPT_NAME": "Zoster encephalitis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "4-char billing code",\
+              "CONCEPT_CODE": "B02.0",\
+              "CONCEPT_ID": 35205737,\
+              "CONCEPT_NAME": "Zoster encephalitis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "5-char billing code",\
+              "CONCEPT_CODE": "B02.24",\
+              "CONCEPT_ID": 45556927,\
+              "CONCEPT_NAME": "Postherpetic myelitis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "5-char billing code",\
+              "CONCEPT_CODE": "B02.21",\
+              "CONCEPT_ID": 45542548,\
+              "CONCEPT_NAME": "Postherpetic geniculate ganglionitis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "ICD10 code",\
+              "CONCEPT_CODE": "B02.7",\
+              "CONCEPT_ID": 45561739,\
+              "CONCEPT_NAME": "Disseminated zoster",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "ICD10 code",\
+              "CONCEPT_CODE": "B02.1",\
+              "CONCEPT_ID": 45561737,\
+              "CONCEPT_NAME": "Zoster meningitis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "5-char billing code",\
+              "CONCEPT_CODE": "B02.29",\
+              "CONCEPT_ID": 45590840,\
+              "CONCEPT_NAME": "Other postherpetic nervous system involvement",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "ICD10 code",\
+              "CONCEPT_CODE": "B02.9",\
+              "CONCEPT_ID": 45581143,\
+              "CONCEPT_NAME": "Zoster without complication",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "4-char billing code",\
+              "CONCEPT_CODE": "B02.7",\
+              "CONCEPT_ID": 35205739,\
+              "CONCEPT_NAME": "Disseminated zoster",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "4-char billing code",\
+              "CONCEPT_CODE": "B02.1",\
+              "CONCEPT_ID": 35205738,\
+              "CONCEPT_NAME": "Zoster meningitis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "ICD10 code",\
+              "CONCEPT_CODE": "B02.8",\
+              "CONCEPT_ID": 45542549,\
+              "CONCEPT_NAME": "Zoster with other complications",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "4-char billing code",\
+              "CONCEPT_CODE": "B02.9",\
+              "CONCEPT_ID": 35205741,\
+              "CONCEPT_NAME": "Zoster without complications",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "4-char billing code",\
+              "CONCEPT_CODE": "B02.8",\
+              "CONCEPT_ID": 35205740,\
+              "CONCEPT_NAME": "Zoster with other complications",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "N",\
+              "STANDARD_CONCEPT_CAPTION": "Non-Standard",\
+              "VOCABULARY_ID": "ICD10CM"\
+            \}\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "55560002",\
+              "CONCEPT_ID": 4205455,\
+              "CONCEPT_NAME": "Disseminated herpes zoster",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "4740000",\
+              "CONCEPT_ID": 443943,\
+              "CONCEPT_NAME": "Herpes zoster",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "21954000",\
+              "CONCEPT_ID": 138682,\
+              "CONCEPT_NAME": "Herpes zoster auricularis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "98541000119101",\
+              "CONCEPT_ID": 45770836,\
+              "CONCEPT_NAME": "Herpes zoster myelitis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "111861003",\
+              "CONCEPT_ID": 436336,\
+              "CONCEPT_NAME": "Herpes zoster with nervous system complication",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "111859007",\
+              "CONCEPT_ID": 440329,\
+              "CONCEPT_NAME": "Herpes zoster without complication",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "282741006",\
+              "CONCEPT_ID": 4151978,\
+              "CONCEPT_NAME": "Post-herpetic neuritis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "76462000",\
+              "CONCEPT_ID": 192239,\
+              "CONCEPT_NAME": "Post-herpetic polyneuropathy",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "17974002",\
+              "CONCEPT_ID": 381504,\
+              "CONCEPT_NAME": "Post-herpetic trigeminal neuralgia",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \}\
+        ]\
+      \}\
+    \},\
+    \{\
+      "id": 6,\
+      "name": "Herpes Zoster Antivirals (Drug)",\
+      "expression": \{\
+        "items": [\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Ingredient",\
+              "CONCEPT_CODE": "281",\
+              "CONCEPT_ID": 1703687,\
+              "CONCEPT_NAME": "acyclovir",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Ingredient",\
+              "CONCEPT_CODE": "68099",\
+              "CONCEPT_ID": 1703603,\
+              "CONCEPT_NAME": "famciclovir",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Ingredient",\
+              "CONCEPT_CODE": "73645",\
+              "CONCEPT_ID": 1717704,\
+              "CONCEPT_NAME": "valacyclovir",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Ingredient",\
+              "CONCEPT_CODE": "33562",\
+              "CONCEPT_ID": 1724700,\
+              "CONCEPT_NAME": "foscarnet",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Ingredient",\
+              "CONCEPT_CODE": "4678",\
+              "CONCEPT_ID": 1757803,\
+              "CONCEPT_NAME": "ganciclovir",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm"\
+            \},\
+            "includeDescendants": true\
+          \}\
+        ]\
+      \}\
+    \},\
+    \{\
+      "id": 10,\
+      "name": "Immunocompromising conditions",\
+      "expression": \{\
+        "items": [\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Ingredient",\
+              "CONCEPT_CODE": "8640",\
+              "CONCEPT_ID": 1551099,\
+              "CONCEPT_NAME": "prednisone",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "ATC 5th",\
+              "CONCEPT_CODE": "S03CA02",\
+              "CONCEPT_ID": 21605207,\
+              "CONCEPT_NAME": "prednisolone and antiinfectives; ophthalmic, otic",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "C",\
+              "STANDARD_CONCEPT_CAPTION": "Classification",\
+              "VOCABULARY_ID": "ATC"\
+            \},\
+            "includeDescendants": true\
+          \}\
+        ]\
+      \}\
+    \}\
+  ],\
+  "PrimaryCriteria": \{\
+    "CriteriaList": [\
+      \{\
+        "ConditionOccurrence": \{\
+          "CorrelatedCriteria": \{\
+            "Type": "ALL",\
+            "CriteriaList": [\
+              \{\
+                "Criteria": \{\
+                  "DrugExposure": \{\
+                    "CodesetId": 6\
+                  \}\
+                \},\
+                "StartWindow": \{\
+                  "Start": \{\
+                    "Days": 7,\
+                    "Coeff": -1\
+                  \},\
+                  "End": \{\
+                    "Days": 7,\
+                    "Coeff": 1\
+                  \},\
+                  "UseEventEnd": false\
+                \},\
+                "Occurrence": \{\
+                  "Type": 2,\
+                  "Count": 1\
+                \}\
+              \}\
+            ],\
+            "DemographicCriteriaList": [],\
+            "Groups": []\
+          \},\
+          "CodesetId": 3\
+        \}\
+      \}\
+    ],\
+    "ObservationWindow": \{\
+      "PriorDays": 0,\
+      "PostDays": 0\
+    \},\
+    "PrimaryCriteriaLimit": \{\
+      "Type": "All"\
+    \}\
+  \},\
+  "QualifiedLimit": \{\
+    "Type": "All"\
+  \},\
+  "ExpressionLimit": \{\
+    "Type": "All"\
+  \},\
+  "InclusionRules": [\
+    \{\
+      "name": "New episode: no herpes zoster in the prior 365 days",\
+      "expression": \{\
+        "Type": "ALL",\
+        "CriteriaList": [\
+          \{\
+            "Criteria": \{\
+              "ConditionOccurrence": \{\
+                "CodesetId": 3\
+              \}\
+            \},\
+            "StartWindow": \{\
+              "Start": \{\
+                "Days": 365,\
+                "Coeff": -1\
+              \},\
+              "End": \{\
+                "Days": 1,\
+                "Coeff": -1\
+              \},\
+              "UseEventEnd": false\
+            \},\
+            "Occurrence": \{\
+              "Type": 1,\
+              "Count": 0\
+            \}\
+          \}\
+        ],\
+        "DemographicCriteriaList": [],\
+        "Groups": []\
+      \}\
+    \}\
+  ],\
+  "EndStrategy": \{\
+    "DateOffset": \{\
+      "DateField": "StartDate",\
+      "Offset": 30\
+    \}\
+  \},\
+  "CensoringCriteria": [],\
+  "CollapseSettings": \{\
+    "CollapseType": "ERA",\
+    "EraPad": 0\
+  \},\
+  "CensorWindow": \{\},\
+  "cdmVersionRange": ">=5.0.0"\
+\}}

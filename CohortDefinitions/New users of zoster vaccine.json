@@ -1,0 +1,232 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2870
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww29200\viewh18460\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 \{\
+  "ConceptSets": [\
+    \{\
+      "id": 0,\
+      "name": "Herpes zoster (acute, no postherpetic sequelae)",\
+      "expression": \{\
+        "items": [\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "4740000",\
+              "CONCEPT_ID": 443943,\
+              "CONCEPT_NAME": "Herpes zoster",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "282741006",\
+              "CONCEPT_ID": 4151978,\
+              "CONCEPT_NAME": "Post-herpetic neuritis",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "isExcluded": true,\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "76462000",\
+              "CONCEPT_ID": 192239,\
+              "CONCEPT_NAME": "Post-herpetic polyneuropathy",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "isExcluded": true,\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Disorder",\
+              "CONCEPT_CODE": "17974002",\
+              "CONCEPT_ID": 381504,\
+              "CONCEPT_NAME": "Post-herpetic trigeminal neuralgia",\
+              "DOMAIN_ID": "Condition",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "SNOMED"\
+            \},\
+            "isExcluded": true,\
+            "includeDescendants": true\
+          \}\
+        ]\
+      \}\
+    \},\
+    \{\
+      "id": 1,\
+      "name": "Zoster vaccine (any)",\
+      "expression": \{\
+        "items": [\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "CVX",\
+              "CONCEPT_CODE": "187",\
+              "CONCEPT_ID": 706103,\
+              "CONCEPT_NAME": "zoster vaccine recombinant",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "CVX"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Ingredient",\
+              "CONCEPT_CODE": "OMOP5174016",\
+              "CONCEPT_ID": 36856400,\
+              "CONCEPT_NAME": "RECOMBINANT VARICELLA ZOSTER VIRUS GLYCOPROTEIN E ANTIGEN",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm Extension"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "CVX",\
+              "CONCEPT_CODE": "121",\
+              "CONCEPT_ID": 40213260,\
+              "CONCEPT_NAME": "zoster vaccine, live",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "CVX"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Clinical Drug Comp",\
+              "CONCEPT_CODE": "OMOP3127690",\
+              "CONCEPT_ID": 36276815,\
+              "CONCEPT_NAME": "Varicella Virus Vaccine Live (Oka-Merck) strain 19400 UNT",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "RxNorm Extension"\
+            \},\
+            "includeDescendants": true\
+          \},\
+          \{\
+            "concept": \{\
+              "CONCEPT_CLASS_ID": "Vaccine Group",\
+              "CONCEPT_CODE": "188",\
+              "CONCEPT_ID": 706104,\
+              "CONCEPT_NAME": "zoster vaccine, unspecified formulation",\
+              "DOMAIN_ID": "Drug",\
+              "INVALID_REASON": "V",\
+              "INVALID_REASON_CAPTION": "Valid",\
+              "STANDARD_CONCEPT": "S",\
+              "STANDARD_CONCEPT_CAPTION": "Standard",\
+              "VOCABULARY_ID": "CVX"\
+            \},\
+            "includeDescendants": true\
+          \}\
+        ]\
+      \}\
+    \}\
+  ],\
+  "PrimaryCriteria": \{\
+    "CriteriaList": [\
+      \{\
+        "DrugExposure": \{\
+          "CodesetId": 1,\
+          "Age": \{\
+            "Value": 18,\
+            "Op": "gte"\
+          \}\
+        \}\
+      \}\
+    ],\
+    "ObservationWindow": \{\
+      "PriorDays": 365,\
+      "PostDays": 0\
+    \},\
+    "PrimaryCriteriaLimit": \{\
+      "Type": "First"\
+    \}\
+  \},\
+  "QualifiedLimit": \{\
+    "Type": "First"\
+  \},\
+  "ExpressionLimit": \{\
+    "Type": "First"\
+  \},\
+  "InclusionRules": [\
+    \{\
+      "name": "No herpes zoster in the year before vaccination",\
+      "expression": \{\
+        "Type": "ALL",\
+        "CriteriaList": [\
+          \{\
+            "Criteria": \{\
+              "ConditionOccurrence": \{\
+                "CodesetId": 0\
+              \}\
+            \},\
+            "StartWindow": \{\
+              "Start": \{\
+                "Days": 365,\
+                "Coeff": -1\
+              \},\
+              "End": \{\
+                "Days": 0,\
+                "Coeff": 1\
+              \},\
+              "UseEventEnd": false\
+            \},\
+            "Occurrence": \{\
+              "Type": 0,\
+              "Count": 0\
+            \}\
+          \}\
+        ],\
+        "DemographicCriteriaList": [],\
+        "Groups": []\
+      \}\
+    \}\
+  ],\
+  "CensoringCriteria": [],\
+  "CollapseSettings": \{\
+    "CollapseType": "ERA",\
+    "EraPad": 0\
+  \},\
+  "CensorWindow": \{\},\
+  "cdmVersionRange": ">=5.0.0"\
+\}}
