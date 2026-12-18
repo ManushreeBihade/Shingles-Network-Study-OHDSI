@@ -1,94 +1,200 @@
-OHDSI Network Study README Template
-=================
+Effectiveness of Recombinant Zoster Vaccination in Preventing Herpes Zoster Among Adults With Rheumatic Diseases
+=============
 
-An OHDSI study repository is expected to have a README.md file where the header conforms to a standard. A template README file is provided here:
+<img src="https://img.shields.io/badge/Study%20Status-Started-blue.svg" alt="Study Status: Started">
 
-**[README file template](templateREADME.md)**
+- Analytics use case(s): **Population-Level Estimation**
+- Study type: **Clinical Application**
+- Tags: **Herpes Zoster, Shingles, Rheumatic Diseases, Recombinant Zoster Vaccine, Pneumococcal Vaccine, Vaccine Effectiveness, Comparative Effectiveness**
+- Study lead: **TBD**
+- Study team: **Johns Hopkins University OMOP Project Team — Group 4**
+- Study lead forums tag: **TBD**
+- Protocol: **Version 1.0 developed**
+- Phenotype Development: **Cohort definitions developed in OHDSI ATLAS**
+- Study Analysis Package: **Pending**
 
-Here is a good example of a filled out network study [Type2DMLegend](https://github.com/ohdsi-studies/LegendT2dm).
+## Description
 
-Another required element of an OHDSI study repository is the _Study Protocol_ document. A [template protocol document](https://github.com/OHDSI-JHU/NetworkStudy_Template/blob/master/Documents/Protocol.Rmd) is included in the Documents folder of this repo.
+This study aims to evaluate whether recombinant zoster vaccination (RZV) is associated with a lower risk of herpes zoster among adults aged 18 years or older with rheumatic diseases compared with pneumococcal vaccination without prior zoster vaccination, using observational health data standardized to the OMOP Common Data Model (CDM).
 
-Here is the [LegendT2dm protocol document](https://github.com/ohdsi-studies/LegendT2dm/blob/master/Documents/Protocol/Protocol.Rmd) as an example.
+Pneumococcal vaccination was selected as the active comparator because its clinical indications overlap with those of RZV, particularly among immunosuppressed patients with rheumatic diseases. Comparing two vaccinated populations may help reduce healthy vaccinee bias and differences in healthcare-seeking behavior.
 
-**Tip:**
-In Github, md (markdown) files are automatically, but html are not.  Prepend the html url with this to view your changes.  [LegendT2M Protocol hmtl viewer](https://htmlpreview.github.io/?https://github.com/ohdsi-studies/LegendT2dm/blob/master/docs/Protocol.html)
+The study focuses on patients initiating RZV, regardless of whether they subsequently receive a second dose. Three cohort definitions have been developed using OHDSI ATLAS. Formal phenotype validation and comparative effectiveness analysis using real-world observational data are pending.
 
-When initiating a repository, please copy this file, rename it to 'README.md', and fill in the fields as appropriate.
+## Research Question
 
-The information in the repository README file will be used to automatically update the [list of OHDSI research studies](https://data.ohdsi.org/OhdsiStudies/), so it is important to fill in the template accurately, and keep it up-to-date.
+Among adults aged 18 years or older with rheumatic diseases and no documented prior zoster vaccination, is initiation of recombinant zoster vaccination (RZV) associated with a lower risk of developing herpes zoster compared with pneumococcal vaccination?
 
-## Elements in the README template
-
-| Element | Description |
-| ------- | ----------- |
-| [Study title]      | A meaningful title of the research project.            
-| Study status badge | A badge indicating the study status. See [below](#study-status) for valid options. |
-| Next Steps |  What needs to be done next and what is the time expected |
-| Research Question | A brief description of the research question being addressed. |
-| Analytics use case | One or more analytics use cases included in the study (in a comma-separated list). See [below](#analytics-use-cases) for valid options. |
-| Study type | The type of study. See [below](#study-types) for valid options. |
-| Tags | Zero, one, or more additional keywords that can be used to filter the list of studies. The list of tags is not restricted, but be conservative in making up new tags. For example: `EHDEN` to identify studies that are part of the [EHDEN project](https://www.ehden.eu/). |
-| Study lead | The name of the study lead.|
-| Study lead forums tag | The OHDSI forums tag of the study lead, which can be used to contact the lead. It is recommended to make this a hyperlink to lead's forums profile |
-| Study team | The team leading the study. |
-| Phenotype Development | Identify phenotype definitions |
-| Phenotype Evaluation | Indicating dataset used and steps to evaluate phenotype validity. Identify the "noisy positive" (highly specific) and "noisy negative" (highly sensitive) cohorts used for phenotype evaluation. |
-| Cohort Definitions | A brief description of the exposure and outcome cohorts and delineation of the JSON definitions included in the _Phenotypes_ and _Cohorts_ folders |
-| Cohort Diagnostics | A hyperlink to the R Shiny app where the cohort diagnostics results can be viewed. |
-| Analysis Specifications | A brief description of the analysis design choices made by the study team. A detailed description of the study design should be included in the study protocol document. |
-| HADES Packages | List the HADES software packages required for network study execution. |
-| Study Sites | List the data partners involved in the network study and indicate the status of each site corresponding to: preparing for analysis, running analysis, results produced. |
-| Results explorer | A hyperlink to a web app (e.g. a Shiny app) where the results of the study can be explored. |
-| Study start date | When did work on the study commence? This date typically indicates when development of the protocol was initiated. Format: [Month] [Day], [Year] (e.g. May 1, 2019)|
-| Study end date | When was the study completed? This typically indicates when the analyses were completed and the results have been collected. Do not enter future (planned) dates here. Format: [Month] [Day], [Year] (e.g. May 1, 2019)| 
-| Protocol | A hyperlink to the protocol. The protocol is expected to be a document in the study repository itself. | 
-| Publications | Zero, one or more hyperlinks to papers produced as part of the study (comma-separated). | 
-
-
-### Study Status
-
-Choose one of the following options:
-
-| Badge             | Description                          |
-| ----------------- | ------------------------------------ |
-| <img src="https://img.shields.io/badge/Study%20Status-Repo%20Created-lightgray.svg" alt="Study Status: Repo Created"> | The study repository has just been created. Work has not yet commenced. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Started-blue.svg" alt="Study Status: Started"> | A first commit was made (to something else than the README file). Work has commenced. |
-| <img src="https://img.shields.io/badge/Study%20Status-Design%20Finalized-brightgreen.svg" alt="Study Status: Design Finalized"> | The protocol and study code have been finalized. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Results%20Available-yellow.svg" alt="Study Status: Results Available"> | The study results are publicly available, for example in a paper or results explorer app. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Complete-orange.svg" alt="Study Status: Complete"> | The study is complete, no further dissemination planned. | 
-| <img src="https://img.shields.io/badge/Study%20Status-Suspended-red.svg" alt="Study Status: Suspended"> | The study has been suspended, and may or may not be continued at a later point in time. | 
-
-Copy the relevant markdown code from [this page](badgesMarkdownCode.md), and paste it in your README file, just below the study title.
-
-### Study Progress
+## Study Progress
 
 | Study Attribute | Value |
-| ------- | ----------- |
-| IRB materials sufficient for review | No, Yes |
-| Cohort definition available | No, Yes |
-| Data partner recruitment status | Not Ready, Open, Closed |
-| Deadline for adding new data partners | MM/DD/YYYY |
-| Protocol building team recrutiment status | Not Ready, Open, Closed |
-| Deadline for adding new protocol building team members | MM/DD/YYYY |
-| Manuscript preparation team recruitment status | Not Ready, Open, Closed |
-| Deadline for adding new manuscript preparation team members | MM/DD/YYYY |
+|---|---|
+| Cohort definition available | Yes |
+| Study protocol | Version 1.0 developed |
+| Concept set development | Completed; final validation pending |
 
+## Phenotype Development
 
-### Analytics Use Cases
+Three cohort definitions have been developed using OHDSI ATLAS:
 
-Choose one or more options from: 
+- Target: Patients with rheumatic diseases initiating recombinant zoster vaccination.
+- Comparator: Patients with rheumatic diseases receiving pneumococcal vaccination without prior zoster vaccination.
+- Outcome: New episode of acute herpes zoster supported by systemic antiviral treatment.
 
-- `Characterization`
-- `Population-Level Estimation`, or
-- `Patient-Level Prediction` 
+The study population includes the following seven rheumatic disease groups:
 
-See [the Data Analytics Use Cases chapter](https://ohdsi.github.io/TheBookOfOhdsi/DataAnalyticsUseCases.html) for more details.
+- Systemic lupus erythematosus (SLE)
+- Dermatomyositis
+- Rheumatoid arthritis (RA)
+- Spondyloarthritis
+- Systemic sclerosis (scleroderma)
+- Giant cell arteritis (GCA)
+- ANCA-associated vasculitis
 
-### Study types
+Phenotype library submission is pending.
 
-Can be either:
+## Cohort Definitions
 
-- `Methods Research` if the study explores a methodological question, for example an evaluation of various propensity score approaches. 
-- `Clinical Application` if the study aims to answer a clinically relevant question, for example 'Does drug A cause outcome B?'.
+| Cohort | ATLAS ID |
+|---|---|
+| Target: RZV first dose in patients with rheumatic diseases | 1798882 |
+| Comparator: Pneumococcal vaccination in patients with rheumatic diseases | 1798969 |
+| Outcome: New herpes zoster infection | 1799033 |
 
+### Target Cohort
+
+Index date: First qualifying recombinant zoster vaccination date.
+
+- Adults aged 18 years or older.
+- At least one recorded dose of recombinant zoster vaccine.
+- At least 365 days of prior continuous observation.
+- At least two qualifying rheumatic disease diagnoses recorded 30–365 days apart, before or on the index date.
+- No documented prior zoster vaccination (RZV or ZVL).
+- No pneumococcal vaccination on the index date.
+- No documented acute herpes zoster in the preceding 365 days or on the index date.
+- Subsequent RZV doses are permitted without resetting follow-up.
+
+Concept sets:
+
+- Recombinant zoster vaccine (RZV)
+- Zoster vaccine (any)
+- Pneumococcal vaccines
+- Rheumatic diseases (seven combined)
+- Herpes zoster (acute, excluding postherpetic sequelae)
+
+### Comparator Cohort
+
+Index date: First qualifying pneumococcal vaccination date.
+
+- Adults aged 18 years or older.
+- At least one qualifying pneumococcal vaccination.
+- At least 365 days of prior continuous observation.
+- At least two qualifying rheumatic disease diagnoses recorded 30–365 days apart, before or on the index date.
+- No documented prior or concurrent zoster vaccination.
+- No documented acute herpes zoster in the preceding 365 days or on the index date.
+- Previous pneumococcal vaccination is permitted.
+- Censoring before subsequent zoster vaccination.
+
+Concept sets:
+
+- Pneumococcal vaccines
+- Zoster vaccine (any)
+- Rheumatic diseases (seven combined)
+- Herpes zoster (acute, excluding postherpetic sequelae)
+
+### Outcome Cohort
+
+Index date: Recorded start date of the acute herpes zoster diagnosis.
+
+- Documented diagnosis of acute herpes zoster.
+- Exclusion of postherpetic sequelae.
+- At least 365 days of prior continuous observation.
+- Systemic antiviral drug exposure within 14 days before or after diagnosis.
+- No documented acute herpes zoster during days −365 to −1 relative to diagnosis.
+- Administrative episode duration of 30 days from the diagnosis start date.
+- All qualifying episodes retained during cohort generation.
+
+Concept sets:
+
+- Herpes zoster (acute, excluding postherpetic sequelae)
+- Systemic antiviral medications for herpes zoster:
+  - Acyclovir
+  - Valacyclovir
+  - Famciclovir
+
+The recorded herpes zoster diagnosis start date will serve as the operational outcome date. This date may differ from actual symptom onset. Potential date shifting in deidentified databases will be assessed before finalizing the analysis.
+
+## Phenotype Evaluation
+
+Preliminary cohort generation was performed using the SynPUF 5% dataset for earlier cohort definitions to assess cohort implementation and feasibility.
+
+Since SynPUF contains data from 2008–2010, before the approval of RZV, it is suitable for preliminary testing of cohort logic but not for evaluating RZV effectiveness.
+
+Generation and formal validation of the updated cohort definitions using real-world observational data are pending.
+
+## Cohort Diagnostics
+
+Pending.
+
+Planned cohort diagnostics include:
+
+- Cohort attrition and population counts.
+- Baseline patient characteristics.
+- Distribution of rheumatic diseases.
+- Distribution of immunosuppressive medications.
+- Outcome event counts and incidence rates.
+- Propensity score overlap.
+- Covariate balance before and after adjustment.
+- Assessment of statistical power.
+
+## Analysis Specifications
+
+- Study design: Retrospective active-comparator cohort study.
+- Target exposure: Initiation of recombinant zoster vaccination (RZV).
+- Active comparator: Pneumococcal vaccination without prior zoster vaccination.
+- Study population: Adults aged 18 years or older with rheumatic diseases.
+- Primary outcome: New episode of acute herpes zoster.
+- Baseline observation period: 365 days.
+- Outcome washout period: 365 days.
+- Antiviral confirmation window: ±14 days relative to herpes zoster diagnosis.
+- Time-at-risk: Day 14 through day 365 after vaccination.
+- Covariate adjustment: Propensity score matching.
+- Statistical model: Cox proportional hazards regression.
+- Primary effect estimate: Adjusted hazard ratio with 95% confidence interval.
+- Censoring: First outcome occurrence, death, end of observation, database cutoff, day 365, or subsequent zoster vaccination in the comparator cohort.
+
+### Covariates
+
+- Age and sex.
+- Individual rheumatic diseases.
+- Immunosuppressive treatment.
+- Corticosteroids.
+- Existing medical conditions.
+- Previous vaccination history.
+- Healthcare utilization.
+
+### Sensitivity Analyses
+
+- Herpes zoster diagnosis-only outcome definition.
+- Herpes zoster diagnosis with documented rash.
+- Antiviral confirmation within 14 days after diagnosis only.
+- Alternative follow-up periods of 90 and 180 days.
+- Follow-up beginning on day 1 after vaccination.
+- Restriction to adults aged 50 years or older.
+- Restriction to patients receiving immunosuppressive treatment.
+- Alternative rheumatic disease identification criteria.
+- Alternative propensity score adjustment and censoring methods.
+
+## Next Steps
+
+1. Validate the rheumatic disease concept sets.
+2. Verify recombinant zoster and pneumococcal vaccine concept set coverage.
+3. Validate the acute herpes zoster concept set.
+4. Refine the systemic antiviral concept set to exclude topical and ophthalmic formulations.
+5. Generate the updated target, comparator and outcome cohorts.
+6. Confirm database availability, study calendar dates and date-shifting practices.
+7. Conduct cohort diagnostics and formal phenotype evaluation.
+8. Assess cohort comparability and statistical power.
+9. Finalize negative control outcomes.
+10. Develop the reproducible study analysis package.
+11. Conduct the primary statistical analysis and sensitivity analyses.
